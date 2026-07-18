@@ -1,0 +1,10 @@
+name = "timeless-movements"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "."
+
+# Replace database_id below with the ID output by:
+#   wrangler d1 create timeless-movements-db
+[[d1_databases]]
+binding = "DB"
+database_name = "timeless-movements-db"
+database_id = "REPLACE_WITH_YOUR_DATABASE_ID"
